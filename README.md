@@ -10,7 +10,6 @@ NovaTech Gadget Store adalah aplikasi web toko gadget yang dibuat menggunakan Ne
 - Favorites (produk favorit)
 - Shopping cart
 - UI modern dan responsif
-- Loading skeleton dan toast notification
 
 ## Kategori Produk
 
